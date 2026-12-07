@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py      @vincent-ai-labs
+/src/backend/database.py      @vincent-ai-labs
+/src/backend/routers/auth.py      @vincent-ai-labs
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/      @vincent-ai-labs
